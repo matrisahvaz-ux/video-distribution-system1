@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control Panel - Video Distribution System</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Video Distribution Control Panel</h1>
+      <div class="connection-status">
+        <span id="connection-indicator" class="indicator disconnected"></span>
+        <span id="connection-text">Connecting...</span>
+      </div>
+    </header>
+    
+    <main>
+      <div class="tv-grid" id="tv-grid">
+        <!-- TV controls will be dynamically generated -->
+      </div>
+      
+      <section class="system-info">
+        <h2>System Information</h2>
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="label">Server:</span>
+            <span class="value" id="server-info">192.168.3.2:9000</span>
+          </div>
+          <div class="info-item">
+            <span class="label">MediaMTX:</span>
+            <span class="value" id="mediamtx-info">192.168.3.2:8888</span>
+          </div>
+          <div class="info-item">
+            <span class="label">Connected TVs:</span>
+            <span class="value" id="connected-count">0/4</span>
+          </div>
+          <div class="info-item">
+            <span class="label">Last Update:</span>
+            <span class="value" id="last-update">-</span>
+          </div>
+        </div>
+      </section>
+      
+      <section class="available-sources">
+        <h2>Available Sources</h2>
+        <div id="sources-list" class="sources-grid">
+          <!-- Sources will be dynamically generated -->
+        </div>
+      </section>
+    </main>
+  </div>
+  
+  <script src="/js/control-panel.js"></script>
+</body>
+</html>

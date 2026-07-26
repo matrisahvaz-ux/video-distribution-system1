@@ -1,0 +1,39 @@
+{
+  "server": {
+    "port": 9000,
+    "host": "192.168.3.2"
+  },
+  "mediamtx": {
+    "host": "192.168.3.2",
+    "port": 8888,
+    "streams": [
+      {
+        "id": "stream01",
+        "name": "Stream 01",
+        "path": "/live/01"
+      },
+      {
+        "id": "stream02",
+        "name": "Stream 02",
+        "path": "/live/02"
+      }
+    ]
+  },
+  "videos": {
+    "directory": "./videos",
+    "supportedFormats": [".mp4", ".mkv", ".webm"]
+  },
+  "player": {
+    "bufferTimeout": 5000,
+    "freezeCheckInterval": 2000,
+    "reconnectDelay": 3000,
+    "maxReconnectAttempts": 10,
+    "healthCheckInterval": 10000
+  },
+  "tvs": [
+    { "id": 1, "name": "TV 1" },
+    { "id": 2, "name": "TV 2" },
+    { "id": 3, "name": "TV 3" },
+    { "id": 4, "name": "TV 4" }
+  ]
+}
